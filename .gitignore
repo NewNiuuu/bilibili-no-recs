@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.DS_Store
+Safari/
+*.zip
+*.xcuserstate
+xcuserdata/
+bilibili-discovery-presets*.json

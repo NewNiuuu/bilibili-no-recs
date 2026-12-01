@@ -1,0 +1,12 @@
+{
+  "name": "bilibili-no-recs",
+  "version": "0.7.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test",
+    "deploy:userscript": "npm run build && node scripts/install-userscript.mjs"
+  },
+  "devDependencies": { "esbuild": "0.28.2" }
+}

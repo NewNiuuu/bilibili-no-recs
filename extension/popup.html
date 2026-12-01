@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>B 站去推荐</title>
+  <link rel="stylesheet" href="settings.css">
+  <script src="popup.js" defer></script>
+</head>
+<body class="popup">
+  <main>
+    <h1>B 站去推荐</h1>
+    <label class="switch"><input type="checkbox" class="enabled" disabled> 显示随机推荐</label>
+    <section aria-labelledby="presets-title">
+      <h2 id="presets-title">一键加载</h2>
+      <div class="preset-quick actions" hidden></div>
+      <p class="preset-empty" hidden>还没有筛选预设。</p>
+      <p class="preset-message" role="status"></p>
+    </section>
+    <footer class="actions">
+      <button type="button" class="options">管理预设</button>
+      <a href="https://search.bilibili.com/all" target="_blank" rel="noopener noreferrer">打开 B 站搜索</a>
+    </footer>
+  </main>
+</body>
+</html>

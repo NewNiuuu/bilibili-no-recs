@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>管理筛选预设 · B 站去推荐</title>
+  <link rel="stylesheet" href="settings.css">
+  <script src="options.js" defer></script>
+</head>
+<body class="options-page">
+  <main>
+    <header>
+      <h1>管理筛选预设</h1>
+      <p>预设存储在这个浏览器里，可以导出 JSON 备份。</p>
+    </header>
+    <section aria-labelledby="presets-title">
+      <h2 id="presets-title">一键加载</h2>
+      <div class="preset-quick actions" hidden></div>
+      <p class="preset-empty" hidden>还没有筛选预设。</p>
+      <p class="preset-message" role="status"></p>
+    </section>
+    <section class="editor" aria-labelledby="rules-title">
+      <h2 id="rules-title">编辑筛选</h2>
+      <form></form>
+      <div class="management"></div>
+    </section>
+  </main>
+</body>
+</html>

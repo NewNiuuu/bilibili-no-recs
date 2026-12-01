@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "B 站去推荐",
+  "version": "0.7.0",
+  "description": "打开 B 站直达搜索页，默认隐藏推荐，按需开启自定义发现。",
+  "permissions": ["storage"],
+  "action": {
+    "default_title": "B 站去推荐",
+    "default_popup": "popup.html",
+    "default_icon": {"16": "icons/16.png", "32": "icons/32.png"}
+  },
+  "icons": {"16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png"},
+  "options_ui": {"page": "options.html", "open_in_tab": true},
+  "content_scripts": [{
+    "matches": ["https://www.bilibili.com/*", "https://search.bilibili.com/*"],
+    "js": ["content.js"],
+    "run_at": "document_start"
+  }]
+}
